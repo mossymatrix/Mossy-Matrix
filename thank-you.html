@@ -11,4 +11,31 @@ body{line-height:1.6}.brand{line-height:1.2;letter-spacing:0}
 .pill{line-height:1.4;gap:24px}.thanks h1{line-height:1.1;letter-spacing:-.025em;margin:24px 0}
 .thanks p{line-height:1.65;margin:0 0 24px}.thanks .pill{margin-top:8px}
 @media(max-width:760px){.thanks{padding:48px 0}.thanks h1{font-size:clamp(44px,8.5vw,64px);letter-spacing:-.025em}.brand{letter-spacing:0}}
-</style></head><body><a class="skip" href="#main">Skip to content</a><div class="wrap"><header><a class="brand" href="./"><img src="assets/logo.png" alt="">Mossy Matrix</a></header><main class="thanks" id="main" tabindex="-1"><span class="eyebrow">Message submitted</span><h1>Thanks for<br>reaching out.</h1><p>Your inquiry has been submitted. We’ll review your project details and get back to you at the email address you provided.</p><p>Need to add something? Email <a href="mailto:mossymatrix@gmail.com">mossymatrix@gmail.com</a>.</p><a class="pill solid" href="./">Back to home <span aria-hidden="true">↗</span></a></main></div></body></html>
+
+/* Readable typography and clear interactive feedback. */
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:16px;font-weight:400;line-height:1.65}
+h1,h2,h3{font-weight:600}
+.brand{font-weight:750}
+nav{font-size:15px}
+.service p,.steps p,.work-info p{font-size:16px;line-height:1.7}
+.eyebrow,.num,.tags,.project-card .project-scope{font-size:13px}
+.tags,.project-card .project-scope{line-height:1.8}
+label{font-size:14px;font-weight:600}
+.form-note{font-size:14px}
+.footer-row{font-size:14px}
+.pill{font-size:16px;font-weight:600;min-height:46px;transition:background-color .18s ease,color .18s ease,border-color .18s ease,box-shadow .18s ease,transform .18s ease}
+a{transition:color .18s ease,text-decoration-color .18s ease}
+a:hover{opacity:1}
+.pill:focus-visible{background:var(--green);color:var(--paper);border-color:var(--green);outline:3px solid var(--heather-dark);outline-offset:4px}
+@media(hover:hover){
+.pill:hover{background:var(--green);color:var(--paper);border-color:var(--green);box-shadow:0 4px 0 #24452f26;transform:translateY(-2px);opacity:1}
+nav .optional:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.work-info a:not(.project-preview):hover,.about-copy a:hover,.form-note a:hover,.thanks p a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.project-preview img{transition:filter .18s ease}
+.project-preview:hover img{filter:brightness(.88)}
+.brand:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+}
+.pill:active{transform:translateY(0);box-shadow:none}
+@media(max-width:760px){nav .pill{font-size:14px}.eyebrow{font-size:12px}.ticker{font-size:12px}.intro{font-size:17px}}
+@media(prefers-reduced-motion:reduce){a,.pill,.project-preview img{transition:none}.pill:hover,.pill:active{transform:none}}
+</style></head><body><a class="skip" href="#main">Skip to content</a><div class="wrap"><header><a class="brand" href="./"><img src="assets/logo.png" alt="">Mossy Matrix</a></header><main class="thanks" id="main" tabindex="-1"><span class="eyebrow">Message submitted</span><h1>Thanks for<br>reaching out.</h1><p>Your inquiry has been submitted. We’ll review your project details and get back to you at the email address you provided.</p><p>Need to add something? Email <a href="mailto:mossymatrix@gmail.com">mossymatrix@gmail.com</a>.</p><a class="pill solid" href="./">Back to Home <span aria-hidden="true">↗</span></a></main></div></body></html>
